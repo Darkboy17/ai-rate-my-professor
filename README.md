@@ -2,6 +2,8 @@
 
 Rate My Professor is a web application designed to help students find the perfect professor for their needs by leveraging AI . It uses a combination of data stored in Pinecone, web scraping, and advanced search and recommendation systems to provide personalized professor recommendations based on user input criteria such as subject area, teaching style, difficulty level, and more. The project is divided into three main levels, each building upon the previous to offer a comprehensive solution for students.
 
+[Live Demo](https://ai-rate-my-professor-ten-psi.vercel.app)
+
 ## Getting Started
 
 ### Prerequisites
