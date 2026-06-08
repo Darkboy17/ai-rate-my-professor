@@ -1,0 +1,376 @@
+{
+    "reviews": [
+        {
+            "professor": "Dr. Amita Roy",
+            "subject": "Introduction to Psychology",
+            "stars": 5,
+            "review": "Dr. Roy is an amazing professor who made psychology so interesting and engaging. Her lectures were always clear and informative."
+        },
+        {
+            "professor": "Prof. Rajesh Kumar",
+            "subject": "Advanced Calculus",
+            "stars": 1,
+            "review": "Prof. Kumar is not a knowledgeable professor and he explains complex concepts in a way that is not easy to understand."
+        },
+        {
+            "professor": "Dr. Meena Patel",
+            "subject": "Modern Indian History",
+            "stars": 5,
+            "review": "Dr. Patel is a passionate professor who brings history to life. Her lectures are always engaging and thought-provoking."
+        },
+        {
+            "professor": "Prof. Ravi Sharma",
+            "subject": "Data Structures and Algorithms",
+            "stars": 3,
+            "review": "Prof. Sharma is a good professor who knows his subject well. However, his teaching style can be a bit dry."
+        },
+        {
+            "professor": "Dr. Anjali Singh",
+            "subject": "Microeconomics",
+            "stars": 4,
+            "review": "Dr. Singh is a clear and concise professor who explains economic concepts in a way that is easy to understand. She is always willing to answer questions."
+        },
+        {
+            "professor": "Prof. Suresh Gupta",
+            "subject": "Organic Chemistry",
+            "stars": 2,
+            "review": "Prof. Gupta's lectures are often disorganized and difficult to follow. His exams are also very challenging."
+        },
+        {
+            "professor": "Dr. Neha Verma",
+            "subject": "Environmental Science",
+            "stars": 5,
+            "review": "Dr. Verma is a passionate professor who cares about her students. She is always willing to help and goes above and beyond to make her classes engaging."
+        },
+        {
+            "professor": "Prof. Ashok Rao",
+            "subject": "Differential Equations",
+            "stars": 3,
+            "review": "Prof. Rao is a knowledgeable professor who is good at explaining complex mathematical concepts. However, his exams can be quite difficult."
+        },
+        {
+            "professor": "Dr. Priya Nair",
+            "subject": "Sociology of India",
+            "stars": 4,
+            "review": "Dr. Nair is a great professor who is both knowledgeable and engaging. Her lectures are always interesting and thought-provoking."
+        },
+        {
+            "professor": "Prof. Ramesh Menon",
+            "subject": "Operating Systems",
+            "stars": 2,
+            "review": "Prof. Menon's lectures are often boring and difficult to follow. He is also not very approachable."
+        },
+        {
+            "professor": "Dr. Nisha Jain",
+            "subject": "International Relations",
+            "stars": 5,
+            "review": "Dr. Jain is a fantastic professor who is both knowledgeable and passionate about her subject. Her lectures are always engaging and informative."
+        },
+        {
+            "professor": "Prof. Rakesh Patel",
+            "subject": "Physics I",
+            "stars": 3,
+            "review": "Prof. Patel is a good professor who knows his subject well. However, his lectures can be a bit dry and difficult to follow."
+        },
+        {
+            "professor": "Dr. Arti Singh",
+            "subject": "Indian Classical Music",
+            "stars": 5,
+            "review": "Dr. Singh is a talented and passionate musician who brings Indian classical music to life. Her classes are always enjoyable and informative."
+        },
+        {
+            "professor": "Prof. Suresh Kumar",
+            "subject": "Database Systems",
+            "stars": 2,
+            "review": "Prof. Kumar's lectures are often disorganized and difficult to follow. He is also not very helpful to students."
+        },
+        {
+            "professor": "Dr. Meenakshi Gupta",
+            "subject": "Comparative Literature",
+            "stars": 4,
+            "review": "Dr. Gupta is a knowledgeable and engaging professor who brings literature to life. Her classes are always interesting and thought-provoking."
+        },
+        {
+            "professor": "Prof. Rajeev Verma",
+            "subject": "Calculus II",
+            "stars": 3,
+            "review": "Prof. Verma is a good professor who knows his subject well. However, his exams can be quite difficult."
+        },
+        {
+            "professor": "Dr. Neha Sharma",
+            "subject": "Indian Philosophy",
+            "stars": 5,
+            "review": "Dr. Sharma is a passionate and knowledgeable professor who brings Indian philosophy to life. Her classes are always engaging and informative."
+        },
+        {
+            "professor": "Prof. Ashok Singh",
+            "subject": "Numerical Methods",
+            "stars": 2,
+            "review": "Prof. Singh's lectures are often boring and difficult to follow. He is also not very approachable."
+        },
+        {
+            "professor": "Dr. Priya Rao",
+            "subject": "Ancient Indian History",
+            "stars": 4,
+            "review": "Dr. Rao is a great professor who is both knowledgeable and engaging. Her lectures are always interesting and thought-provoking."
+        },
+        {
+            "professor": "Prof. Ramesh Patel",
+            "subject": "Artificial Intelligence",
+            "stars": 3,
+            "review": "Prof. Patel is a good professor who knows his subject well. However, his exams can be quite difficult."
+        },
+        {
+            "professor": "Prof. Crystal Endsley",
+            "subject": "Africana",
+            "stars": 5.0,
+            "review": "If you don't take her class you're a fool! She was by far the best professor I ever had. Even though she required you to write papers it is simple. She give pop quiz and it's basic knowledge. She's funny and willing to help if you ask."
+        },
+        {
+            "professor": "Prof. Jason Cross",
+            "subject": "Chemistry",
+            "stars": 4.0,
+            "review": "Only need 50% of tophat points for participation. Lecture recordings are posted. Labs are super boring but the post-lab discussions are worth more than your exam grades. Exam reviews are VERY similar to the actual exam. Lots of easy points if you just look at your feedback for lab reports from previous weeks. Get ready for reaction mechanisms"
+        },
+        {
+            "professor": "Prof. Yelena Zotova",
+            "subject": "Russian",
+            "stars": 5.0,
+            "review": "Get ready for homework regardless of any Russian class you're taking! It's learning a language-- there's going to be lots of time put into it. She is such a kind and funny sarcastic woman who is fun to learn from. She teaches not only the language but the culture surrounding it which helps with immersion. She can be strict but because she cares!"
+        },
+        {
+            "professor": "Prof. Zoe Stamatopoulou",
+            "subject": "Classics",
+            "stars": 4.5,
+            "review": "Professor Zoe is great. She makes class fun and entertaining. She is always really excited about what she is teaching and always able to answer any questions. Loved her class."
+        },
+        {
+            "professor": "Prof. Zoubeida  Ounaies",
+            "subject": "Mechanical",
+            "stars": 1.0,
+            "review": "She is a sweet women, but her grading is downright unfair.  Would never take her again, don't bother going to class if you have to, you'll learn more on your own studying. The labs are brutally long and you will receive a grade lower than what any other professor in the world would give you. Also doesn't know how to answer emails."
+        },
+        {
+            "professor": "Prof. Seul Yoo",
+            "subject": "Music",
+            "stars": 5.0,
+            "review": "This was a really easy class and it is difficult to do bad unless you don't practice the piano. Would recommend for easy A."
+        },
+        {
+            "professor": "Prof. Stephen Flood",
+            "subject": "Mathematics",
+            "stars": 4.0,
+            "review": "Good prof"
+        },
+        {
+            "professor": "Prof. Allison Flemming",
+            "subject": "Social",
+            "stars": 4.0,
+            "review": "I haven't attended class since the first week of the semester. The study guides for exams are very self explanatory and a lot of the assignments are just reflections based on podcasts/videos. The Professional Plan project is slightly tedious, but nothing you need to actually go to class for"
+        },
+        {
+            "professor": "Prof. Valerie Flamini",
+            "subject": "Art",
+            "stars": 2.0,
+            "review": "Tons of reading so be prepared. Tough grader."
+        },
+        {
+            "professor": "Prof. Juan Pablo Neyret",
+            "subject": "Spanish",
+            "stars": 2.5,
+            "review": "Senor is a good guy. You will laugh in his class a decent amount. You do have to study though. If you know of a better alternative, take it, but he is really not that bad."
+        },
+        {
+            "professor": "Prof. We Jung Yi",
+            "subject": "Korean",
+            "stars": 4.0,
+            "review": "Professor Yi is very dedicated to her subject and wants to help you do well. If you care about Korean history, film, Korean politics, or related topics you will do well. Her lectures can be boring, but they are important to your essay. You must watch films outside of class and prepare talking points for discussion. I would take this class again."
+        },
+        {
+            "professor": "Prof. Jin Lee",
+            "subject": "Political",
+            "stars": 5.0,
+            "review": "Great teacher."
+        },
+        {
+            "professor": "Prof. Dongwon Lee",
+            "subject": "Computer",
+            "stars": 1.0,
+            "review": "Dongwon is a nice guy, but his grading system is very unfair. The tests take a very large portion of your grade, and if you do poorly on one of them, prepare for your grade to drop big time. His lectures are very long and hard to follow. His handwriting is hard to read as well. The layout of the class was horrible and leaves little room for error. "
+        },
+        {
+            "professor": "Prof. Vandana Kalia",
+            "subject": "Biological",
+            "stars": 3.0,
+            "review": "She and dr sarkar teach the class together. They're a little hard to understand but she talks slower and is easier. The class is a lot of memorization but they grade very easily they said they've never failed anyone. I had like 80s 90s and a 60 I think and I still got an A :) definitely interesting and you learn a lot."
+        },
+        {
+            "professor": "Prof. Joel Vanden",
+            "subject": "Finance",
+            "stars": 1.0,
+            "review": "He never posts any material online, and does the bare minimum to help students. Prefers we discuss with other peers instead of coming to him for help. He does not really care about his students; ruined my mental health. Unless you are a Finance whiz that doesn't need much help, do not take this professor."
+        },
+        {
+            "professor": "Prof. Adriana Van Hel",
+            "subject": "Psychology",
+            "stars": 5.0,
+            "review": "Some of the  material covered was based her own research so she really knew what she was talking about and gave great examples for each topic to make it easy to learn. The most interesting Psych class I  took and "
+        },
+        {
+            "professor": "Prof. Ariane Cruz",
+            "subject": "Women's",
+            "stars": 3.0,
+            "review": "ALOT OF READING... but I never did any. go to class and take notes, midterm is pretty specific so take good notes. second half of course is facilitations/student presentations so dont worry about notes. (but double check ur syllabus). class facilitation was tedious for me but I mean oh well. grading was fair and the course is super cool tho!"
+        },
+        {
+            "professor": "Prof. Robert Crassweller",
+            "subject": "Horticulture",
+            "stars": 2.5,
+            "review": "No Comments"
+        },
+        {
+            "professor": "Prof. Nathan Craig",
+            "subject": "Anthropology",
+            "stars": 5.0,
+            "review": "great class!"
+        },
+        {
+            "professor": "Prof. Joseph Verica",
+            "subject": "Biological",
+            "stars": 5.0,
+            "review": "Professor Verica was an amazing teacher! I found the content kind of boring, but his lectures kept me interested. He's super cool and super nice and super chill. Wish I could take his class again. Just beware there's a lot of tests which can be difficult but homework is easy. Super cool guy 10/10 absolute legend."
+        },
+        {
+            "professor": "Prof. Judith Withrow",
+            "subject": "Psychology",
+            "stars": 4.0,
+            "review": "She is a very kind, nice teacher and it was always a pleasure emailing her. The course I would say is somewhat easy as long as you put in effort, but be warned the tests and quizzes are tough."
+        },
+        {
+            "professor": "Prof. Justin Clark",
+            "subject": "History",
+            "stars": 3.5,
+            "review": "Justin Tyler Clark is great professor. Class is mandatory, and there is long readings for homework every night.  Never cracked opened my books and still got an A. 2 debates a semester and as long as you participate, you'll be fine. He is always willing to help. Take if you want an easy Gen Ed A."
+        },
+        {
+            "professor": "Prof. Kordor Pyrbot",
+            "subject": "Audio Signal Processing",
+            "stars": 4.3,
+            "review": "Prof. Pyrbot is a decent professor who knows his subject well. However, his lectures can be a bit monotonous and hard to follow. The assignments are challenging but manageable if you put in the effort."
+        },
+        {
+            "professor": "Prof. Ansie Jana",
+            "subject": "Fashion Design",
+            "stars": 4.7,
+            "review": "Prof. Jana is an inspiring and creative professor who brings a lot of energy to her classes. Her assignments are challenging but very rewarding, and she always provides constructive feedback. She encourages students to think outside the box and explore their creativity."
+        },
+        {
+            "professor": "Prof. Don Wahlang",
+            "subject": "Music",
+            "stars": 4.1,
+            "review": "Prof. Wahlang is a knowledgeable and passionate music professor. His classes are engaging and he always encourages students to participate. However, his grading can be quite strict, so make sure to stay on top of your assignments."
+        },
+        {
+            "professor": "Prof. Joel Pyrbot",
+            "subject": "Music/Guitar",
+            "stars": 4.1,
+            "review": "Prof. Pyrbot is a virtuoso guitar instructor who infuses his classes with an infectious enthusiasm. His lessons are meticulously crafted, and he offers precise guidance to elevate students' skills. However, his grading can be as unforgiving as a broken guitar string, so consistent practice and diligence are essential."
+        },
+        {
+            "professor": "Prof. Bryan Khongwar",
+            "subject": "Creative Arts",
+            "stars": 1.9,
+            "review": "Prof. Khongwar's classes lack structure and creativity. His feedback is often vague and unhelpful, making it difficult to improve. The assignments are uninspiring and do not encourage artistic growth. Overall, the course was disappointing and did not meet my expectations."
+        },
+        {
+            "professor": "Prof. Sdee Mode",
+            "subject": "Videography/Sports",
+            "stars": 3.9,
+            "review": "Prof. Mode's classes are well-structured and engaging. His feedback is constructive and helpful, making it easier to improve. The assignments are challenging and encourage creativity. Overall, the course was rewarding and met my expectations."
+        },
+        {
+            "professor": "Prof. Melissa Altman",
+            "subject": "Mathematics",
+            "stars": 3.0,
+            "review": "Her lectures were her writing words explaining the math problems w/o examples of the actual math problems, and that is really hard for me. I suck at math but pulled through with a good grade so I'm happy. She allows cheat sheets on pretty much everything, hw has 3 attempts per problem. She's chill and nice tho, just didn't like her teaching style."
+        },
+        {
+            "professor": "Prof. Melissa McGuire",
+            "subject": "History",
+            "stars": 1.0,
+            "review": "she is very nice, caring and has a lot of passion for history but her lectures/readings are all online, she doesn't actually teach in class and just explains what you already had read/watched in her lectures. she also gives out pop-quizzes which can make or break your grade so being consistent with the work. ATTENDANCE IS INPORTANT!"
+        },
+        {
+            "professor": "Prof. Melanie Austin",
+            "subject": "Health",
+            "stars": 5.0,
+            "review": "austin was AWESOME! i just gotta say one thing: i had history of disordered eating and doing the food food diary for class would have been triggering for me so i straight up left the assignment blank and gave my reasoning. i expected a zero but austin gave me 100%. a G!!"
+        },
+        {
+            "professor": "Prof. Xanthe Farnworth",
+            "subject": "Marketing",
+            "stars": 3.0,
+            "review": "She calls on people (no raising hands). She also had some trouble learning people's names (like how to pronounce them properly). Group work. Difficult grammar quizzes/lessons. Not terribly hard to pass/get a good grade, just annoying."
+        },
+        {
+            "professor": "Prof. Christina Xan",
+            "subject": "English",
+            "stars": 5.0,
+            "review": "Shes actually the goat, 3 speeches and 3 papers throughout the semester. The course is easy until crunch time but overall the course is easy and I HIGHLY recommend taking the course. Dr. X is the sweetest professor ever and she has your best interest at heart."
+        },
+        {
+            "professor": "Prof. Jessica Yorks",
+            "subject": "Sociology",
+            "stars": 5.0,
+            "review": "Prof Yorks is genuinely one of the nicest people I have met here at UConn. She is so sweet, caring, and actually wants you to succeed. She answers my emails quickly, ready to help. I would def recommend her. Her classes aren't really hard, you just need to show up and do your work. Show up, read and take the online quizzes - you'll be good"
+        },
+        {
+            "professor": "Prof. Marius Minea",
+            "subject": "Computer",
+            "stars": 5.0,
+            "review": "Great guy, almost always accessible outside class and will help you out, pushing you to find your own solutions. \n\nDo NOT however mention the 2019 diagonal line incident under ANY CIRCUMSTANCES.  "
+        },
+        {
+            "professor": "Prof. Dawn Marie-Oliver",
+            "subject": "Computer",
+            "stars": 5.0,
+            "review": "this is specifically for css 107: prof dawn is a very kind and is always willing to help if you are lost. there are NO midterms/finals in this class. just projects! taking this class is a fun way to understand coding. the only thing to worry about is showing up to class to complete the graded lab."
+        },
+        {
+            "professor": "Prof. Gabrielle Likavec",
+            "subject": "Geography",
+            "stars": 5.0,
+            "review": "Gabi has been the only professor at cmich that I love. Going to class was so much fun. I'm not going to lie, I learned more in this class than I did in all my other education classes combined. She is sweet, caring, and she will call you out on your bull. Which is needed. Idk what's up with the bad reviews but don't let that steer you she's awesome."
+        },
+        {
+            "professor": "Prof. Vinicius Navarro",
+            "subject": "Film Studies",
+            "stars": 4.9,
+            "review": "Course: VM201; Quality: 5; Difficulty: 2; Grade: A; Would take again: Yes. A lot of the class is discussions and he is very good at facilitating them. He is great at providing input to push the class forward without inpeding the train of conversation. It's also immediately obvious that he really cares about the class and the students. It might depend on who's in your class but this was my favorite class I've taken so far. Tags: Gives good feedback, Caring, Online Savvy\n\nCourse: VM201; Quality: 5; Difficulty: 3; Grade: Not sure yet; Would take again: Yes. I'm only two months into this class and I love Vinicius. His teaching style is so well-thought out and articulate. You can tell he really cares about his students. Very interesting lectures and clear understanding of how to teach. Honestly one of my favorite professors. Bro slays. Tags: Amazing lectures , Clear grading criteria, Gives good feedback\n\nCourse: VM311; Quality: 5; Difficulty: 4; Would take again: Yes. What a genuinely great professor! Vinicius is cool, insightful, and clearly passionate about his job. Such a sweet and wonderful learning experience. There were certain things about the class I wish were different, but if you want to be immersed in a subject, take this class. One of the best I've had at Emerson. Tags: Participation matters, Gives good feedback, Inspirational\n\nCourse: VM101; Quality: 5; Difficulty: 2; Grade: A; Would take again: Yes. Vinicius rules. Tags: Participation matters, Gives good feedback, Hilarious\n\nCourse: VM101; Quality: 5; Difficulty: 2; Would take again: Yes. Vinicius is the best. You learn so much in this class. Tests are structured well and are open note"
+        },
+        {
+            "professor": "Prof. Alethea Baker",
+            "subject": "Psychology",
+            "stars": 3.5,
+            "review": "Course: 8245; Quality: 2; Difficulty: 1; Grade: A+. Lack of feedback, lack of guidance, and lack of direction in the class. No true reason for grades. Tags: Graded by few things\n\nCourse: 9000; Quality: 5; Difficulty: 1. Dr. Baker was the chair of my dissertation committee.  She was a tremendous supportadvocate for me.  I would encourage anyone who is looking for a Chair to consider her."
+        },
+        {
+            "professor": "Prof. David Farrugia",
+            "subject": "Counseling",
+            "stars": 4.7,
+            "review": "Course: EDC573; Quality: 5; Difficulty: 3; Grade: A+; Would take again: Yes. LOVEE Dr. Farrugia. He always makes time at the start of each class to check in with folks on how what we are learning applies to real life. For counseling, that's critical because it changes the way you view every interaction LOL. He is a fair grader, clear in his expectation & you learn a ton from lectures. No busy work, everything is meaningful. Tags: Participation matters, Amazing lectures , Inspirational\n\nCourse: EDC561; Quality: 4; Difficulty: 1; Grade: A-; Would take again: Yes. Only met a few times and he's nice. Assigns a text but I never used it, just find a classmate that did get the text and ask to reference ONE page and you'll be fine. 2 papers and a few discussion posts. Doesn't really teach. Final is nonsense but work with a buddy and you'll do fine. Tags: Participation matters\n\nCourse: EDC573; Quality: 5; Difficulty: 2; Would take again: Yes. What a kind and approachable man! Never made you feel inferior. The class consisted of discussions and even allowed us to break off into groups and practice counseling theories. Clear and simple grading criteria. Assignments are straightforward and exams are easy if you pay attn in class. Hard to fail. Loved his class! Tags: Respected, Inspirational, Clear grading criteria\n\nCourse: EDC573; Quality: 5; Difficulty: 3; Grade: A. Great teacher.  Cares about the material he is presenting and it shows.\n\nCourse: EDC577; Quality: 4; Difficulty: 5. No Comments"
+        },
+        {
+            "professor": "Prof. Thomas Robotham",
+            "subject": "English",
+            "stars": 4.1,
+            "review": "Course: COMM101R; Quality: 4; Difficulty: 1; Grade: A+; Would take again: Yes. Easy A I promise. Super sweet professor, but the lectures are very boring. Easy grader, and you have plenty of time to get things done and even then he is very understanding about late stuff.\n\nCourse: ENGL114L; Quality: 5; Difficulty: 1; Grade: A; Would take again: Yes. Great teacher, you can tell he cares about his students. He is very passionate about English and is just a kind teacher overall. I ended the class with a 98 and he is super lenient on grading and extensions. Tags: Get ready to read, Hilarious, Caring\n\nCourse: ENGL114L; Quality: 5; Difficulty: 1; Grade: A; Would take again: Yes. The class consisted mostly of having a down to earth discussion about the readings assigned each week and finding the similarities and differences between authors. There is about one 300 word writing each week or 2 weeks plus a few bigger ones for the final. Not too much work and if you attend the lectures the writings get a million times easier Tags: Get ready to read, Gives good feedback, Respected\n\nCourse: COMM101R; Quality: 5; Difficulty: 1; Would take again: Yes. It's a very cut and dry class, would recommend it. Tags: Clear grading criteria, Gives good feedback, Accessible outside class\n\nCourse: ENGL114L; Quality: 5; Difficulty: 1; Grade: A+; Would take again: Yes. Highly recommend him. Tags: Get ready to read, Hilarious, Accessible outside class"
+        },
+        {
+            "professor": "Prof. Sandra Vanegas",
+            "subject": "Mathematics",
+            "stars": 4.0,
+            "review": "Course: MATH1205; Quality: 5; Difficulty: 2; Grade: A; Would take again: Yes. Prof. Vanegas is one of the most accessible professors here at Seton Hall. Keep up with homework and look over study guides before tests. Grades very quickly, and always includes Extra Credit questions. She goes over material in a way that is very easy, even if math isn't your thing. I would recommend that you take her as a required math class!! Tags: Clear grading criteria, Inspirational, Accessible outside class\n\nCourse: MATH1205; Quality: 5; Difficulty: 2; Grade: B+; Would take again: Yes. If you've ever struggled with math, this is the professor you want. She breaks down even the most complex concepts into clear, manageable steps and truly sets her students up for success. She's always approachable, supportive, and easy to reach. An exceptional educator&#8212;once you take her class, you'll understand why no one else compares. Tags: Amazing lectures , Caring, Accessible outside class\n\nCourse: MATH1205; Quality: 5; Difficulty: 2; Grade: B+; Would take again: Yes. Professor Vanegas is a wonderful teacher who truly wants her students to succeed. She often encouraged us to participate, even if we got the answers wrong, and provided many resources to help us study and prepare for exams. Tags: EXTRA CREDIT, Gives good feedback, Accessible outside class\n\nCourse: MATH1205; Quality: 5; Difficulty: 3; Grade: A; Would take again: Yes. The way she teaches is very easy to understand. She makes each class somewhat fun and exciting. Tags: EXTRA CREDIT, Gives good feedback, Caring\n\nCourse: MATH1205; Quality: 5; Difficulty: 2; Grade: A+; Would take again: Yes. Take this from someone who dropped out of math in senior year of hs, prof V is the reason I was able to get over 100% on all my tests in math1205. DO THE HOMEWORK AND REVIEW SHEETS!!! tests have xtra credit Qs, & final rev. sheet was better than of other profs. if u fail in her class, thats on u bc she does everything she can to pass u. Tags: Participation matters, Amazing lectures , Lots of homework"
+        }
+    ]
+}
