@@ -1,0 +1,15 @@
+.env
+.env.*
+.pip-cache
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.log
+.well-known
+venv
+token_usage.json
+app/__pycache__
+app/**/__pycache__
+app/**/*.pyc

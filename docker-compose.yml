@@ -1,0 +1,35 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    env_file:
+      - ./backend/.env
+    environment:
+      CORS_ORIGINS: http://localhost:3000
+      DATA_DIR: /app/app/data
+      MODEL_CACHE_DIR: /app/.cache/huggingface
+      TOKEN_USAGE_FILE: /app/state/token_usage.json
+    ports:
+      - "8000:8000"
+    volumes:
+      - backend-data:/app/app/data
+      - backend-model-cache:/app/.cache/huggingface
+      - backend-state:/app/state
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_BASE_URL: http://localhost:8000
+        NEXT_PUBLIC_APP_TIME_ZONE: Asia/Kolkata
+    depends_on:
+      - backend
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+volumes:
+  backend-data:
+  backend-model-cache:
+  backend-state:

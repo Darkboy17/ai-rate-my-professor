@@ -1,4 +1,32 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Backend
+backend/venv/
+backend/.pip-cache/
+backend/.well-known/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/token_usage.json
+backend/test*.py
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Docker
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 
 # dependencies
 /node_modules
