@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+.chat-container {
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 transparent;
+}
+
+.chat-container::-webkit-scrollbar {
+  width: 10px;
+}
+
+.chat-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chat-container::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: content-box;
+}
+
+.dark .chat-container {
+  scrollbar-color: #475569 transparent;
+}
+
+.dark .chat-container::-webkit-scrollbar-thumb {
+  background: #475569;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+
+.shepherd-modal-overlay-container.shepherd-modal-is-visible path {
+  fill: rgb(15 23 42 / 0.5);
+}
+
+body.professor-tour-overlay-dark .shepherd-modal-overlay-container.shepherd-modal-is-visible path {
+  fill: rgb(2 6 23 / 0.72);
+}
+
+.professor-tour {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 18px 50px rgb(15 23 42 / 0.18);
+  overflow: hidden;
+}
+
+.professor-tour .shepherd-content {
+  border-radius: 8px;
+}
+
+.professor-tour .shepherd-text {
+  color: #334155;
+  font-size: 0.875rem;
+  line-height: 1.5rem;
+  padding: 1rem;
+}
+
+.professor-tour .shepherd-footer {
+  border-top: 1px solid #e2e8f0;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+}
+
+.professor-tour .shepherd-button {
+  background: #047857;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin-left: 0;
+  padding: 0.5rem 0.8rem;
+}
+
+.professor-tour .shepherd-button:not(:disabled):hover {
+  background: #065f46;
+}
+
+.professor-tour .shepherd-button-secondary {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.professor-tour .shepherd-button-secondary:not(:disabled):hover {
+  background: #e2e8f0;
+}
+
+.professor-tour .shepherd-cancel-icon {
+  color: #64748b;
+  font-size: 1.35rem;
+}
+
+.professor-tour .shepherd-cancel-icon:hover {
+  color: #0f172a;
+}
+
+.professor-tour-dark {
+  border-color: #1e293b;
+  box-shadow: 0 18px 50px rgb(0 0 0 / 0.38);
+}
+
+.professor-tour-dark .shepherd-content {
+  background: #020617;
+}
+
+.professor-tour-dark .shepherd-text {
+  color: #cbd5e1;
+}
+
+.professor-tour-dark .shepherd-footer {
+  background: #020617;
+  border-top-color: #1e293b;
+}
+
+.professor-tour-dark .shepherd-button {
+  background: #059669;
+  color: #ffffff;
+}
+
+.professor-tour-dark .shepherd-button:not(:disabled):hover {
+  background: #10b981;
+}
+
+.professor-tour-dark .shepherd-button-secondary {
+  background: #0f172a;
+  color: #cbd5e1;
+}
+
+.professor-tour-dark .shepherd-button-secondary:not(:disabled):hover {
+  background: #1e293b;
+}
+
+.professor-tour-dark .shepherd-cancel-icon {
+  color: #94a3b8;
+}
+
+.professor-tour-dark .shepherd-cancel-icon:hover {
+  color: #f8fafc;
+}
+
+.professor-tour-dark .shepherd-arrow::before {
+  background: #020617;
+  border-color: #1e293b;
+}
