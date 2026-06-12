@@ -1,49 +1,53 @@
-# Rate My Professor
+# Frontend
 
-Rate My Professor is a web application designed to help students find the perfect professor for their needs by leveraging AI . It uses a combination of data stored in Pinecone, web scraping, and advanced search and recommendation systems to provide personalized professor recommendations based on user input criteria such as subject area, teaching style, difficulty level, and more. The project is divided into three main levels, each building upon the previous to offer a comprehensive solution for students.
+This directory contains the Next.js dashboard for AI Rate My Professor. The root
+project README has the full system setup, backend environment variables, API
+contracts, Docker notes, and deployment guidance.
 
-[Live Demo](https://ai-rate-my-professor-ten-psi.vercel.app)
+## Local Development
 
-## Getting Started
-
-### Prerequisites
-
--   Python 3.x
--   ReactJS
--   FastAPI
--   Pinecone
--   BeautifulSoup
--   llamaindex
--   Groq
-
-### Installation
-
-1.  Clone the repository:
-
-```
-   git clone https://github.com/Darkboy17/ai-rate-my-professor.git
+```bash
+npm install
+npm run dev
 ```
 
-2.  Navigate to the project directory:
+Open:
 
-```
-   cd ai-rate-my-professor
-```
-
-3.  Install the required Python packages:
-
-```
-    python -m venv venv
-    pip install -r requirements.txt
+```text
+http://localhost:3000
 ```
 
-4.  Set up your environment variables for Pinecone API key and any other necessary configurations.
+The dashboard expects the FastAPI backend to be available and requires a signed
+in user before showing the chat workspace.
 
-### Usage
+## Environment
 
-- Run the NextJS app:
+Create `frontend/.env.local` for local development:
+
+```bash
+NEXT_PUBLIC_API_BASE_URL=http://127.0.0.1:8000
+NEXT_PUBLIC_APP_TIME_ZONE=Asia/Kolkata
 ```
-	npm run dev
+
+`NEXT_PUBLIC_API_BASE_URL` points the browser client at the backend. Restart the
+dev server after changing it.
+
+## Useful Commands
+
+```bash
+npm run dev
+npm run build
+npm run start
+npm run lint
 ```
 
--   Access the application at  `http://localhost:3000`
+## Key Files
+
+- `src/lib/config.js` defines the backend base URL, timezone, and API route map.
+- `src/lib/api/auth.js` wraps registration, login, refresh, current-user, and
+  logout requests.
+- `src/lib/api/backend.js` wraps chat streaming, scraping, and token-status
+  requests.
+- `src/lib/api/streaming.js` parses server-sent chat events.
+- `src/app/auth/page.js` renders the login/register flow.
+- `src/app/components/Chatbot.js` wires the protected dashboard together.
