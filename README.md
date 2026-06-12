@@ -6,7 +6,7 @@ Students can sign in, chat with an AI assistant about indexed professor reviews,
 scrape new RateMyProfessors profile data, and use the responses to compare
 teaching style, subject fit, difficulty, and student sentiment.
 
-[Live demo](https://ai-rate-my-professor-ten-psi.vercel.app)
+[Live demo](https://ai-rate-my-professor-eta.vercel.app)
 
 ## Table of Contents
 
